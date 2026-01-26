@@ -1,0 +1,26 @@
+// ===== PROJECT STRUCTURE =====
+/*
+GameEngine/
+├── index.html
+├── src/
+│   ├── core/
+│   │   ├── Engine.js
+│   │   ├── Entity.js
+│   │   └── Component.js
+│   ├── math/
+│   │   └── Vec3.js
+│   ├── systems/
+│   │   ├── PhysicsSystem.js
+│   │   ├── RenderSystem.js
+│   │   └── InputSystem.js
+│   ├── components/
+│   │   ├── TransformComponent.js
+│   │   ├── PhysicsComponent.js
+│   │   ├── RenderComponent.js
+│   │   └── ColliderComponent.js
+│   ├── utils/
+│   │   ├── CameraController.js
+│   │   ├── GeometryFactory.js
+│   │   └── MaterialFactory.js
+│   └── main.js
+└── README.md
